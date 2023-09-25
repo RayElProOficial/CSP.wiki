@@ -4,6 +4,7 @@ C#+ Wiki | Home
   C#+ (CSP) is a new API to make C# Coding easier
 
 ### Differencies.
+```
    C#+                | C#
    string myText;     | Text myText;
    int myNum;         | Num myNum;
@@ -13,3 +14,4 @@ C#+ Wiki | Home
    myNum = 123;       | myNum.Assign(123);
    Mydecimal = 0.1;   | Mydecimal.Assign(0.1);
    myNum.ToString();  | myNum.ToText(); //In development.
+```
